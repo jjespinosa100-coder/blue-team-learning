@@ -1,39 +1,16 @@
-# Blue Team Learning Journey 🛡️
+## Progreso del plan (dic 2026 a jun 2027)
 
-Documentación de mi proceso de aprendizaje en ciberseguridad defensiva (Blue Team / SOC Analysis).
+- [ ] Mes 1: Fundamentos, home lab, Fortinet FCF y FCA
+- [ ] Mes 2: Splunk, logs de Windows y Linux, phishing
+- [ ] Mes 3: MITRE ATT&CK, Wireshark, Security+
+- [ ] Mes 4: Respuesta a incidentes, ataques web, malware
+- [ ] Meses 5 y 6: Búsqueda de empleo
 
-**Estudiante:** Ingeniería de Sistemas — UNAD  
-**Especialización en curso:** Seguridad Informática — UNAD  
-**Enfoque:** SOC Analyst / Blue Team  
-**Plataforma principal:** TryHackMe — SOC Level 1 Path
+## Certificaciones
 
----
-
-## Estructura del repositorio
-
-| Carpeta | Contenido |
-|---|---|
-| `01-redes-fundamentos/` | Notas sobre TCP/IP, DNS, protocolos |
-| `02-linux-basico/` | Comandos, logs, administración |
-| `03-siem-splunk/` | Labs y reglas en Splunk |
-| `04-analisis-logs/` | Ejercicios de análisis de eventos |
-| `05-threat-intelligence/` | MITRE ATT&CK, IOCs, herramientas |
-| `06-incident-response/` | Casos prácticos documentados |
-| `writeups/` | Soluciones de retos CyberDefenders |
-
----
-
-## Progreso TryHackMe — SOC Level 1
-
-- [ ] Módulo 1 — Cyber Defence Frameworks
-- [ ] Módulo 2 — Cyber Threat Intelligence
-- [ ] Módulo 3 — Network Security and Traffic Analysis
-- [ ] Módulo 4 — Endpoint Security Monitoring
-- [ ] Módulo 5 — Security Information and Event Management
-- [ ] Módulo 6 — Digital Forensics and Incident Response
-- [ ] Módulo 7 — Phishing
-
----
+- [ ] Fortinet FCF
+- [ ] Fortinet FCA
+- [ ] CompTIA Security+
 
 ## Certificaciones en progreso
 
